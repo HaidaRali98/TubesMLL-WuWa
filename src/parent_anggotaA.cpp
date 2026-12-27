@@ -108,7 +108,7 @@ void showAllBanner(ListBanner LB) {
         cout << "(list banner kosong)\n";
         return;
     }
-    for (adrBanner P = LB.first; P != NULL; P = B->next) {
+    for (adrBanner P = LB.first; P != NULL; P = P->next) {
         printBanner(P);
     }
 }
@@ -139,7 +139,7 @@ void showBannerBesertaKarakter(ListBanner LB) {
     for (adrBanner B = LB.first; B != NULL; B = B->next) {
         printBanner(B);
         if (B->firstRelasi == NULL) {
-            cout << "(belum ada karakter)\n";
+            cout << "   (belum ada karakter)\n";
         }
         for (adrRelasi R = B->firstRelasi; R != NULL; R = R->next) {
             printKarakter(R->toChar);
