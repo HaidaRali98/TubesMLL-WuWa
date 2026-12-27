@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1797744015 source:c:\users\utank\onedrive\pictures\tugas kuliah\matkul semester 3\struktur data\tugasbesarstutafix\tubes_mll_wuwa\src\child_anggotab.cpp
+	"mll_gacha.h"
+
+1797744810 c:\users\utank\onedrive\pictures\tugas kuliah\matkul semester 3\struktur data\tugasbesarstutafix\tubes_mll_wuwa\src\mll_gacha.h
+	<iostream>
+	<string>
+
+1797751981 source:c:\users\utank\onedrive\pictures\tugas kuliah\matkul semester 3\struktur data\tugasbesarstutafix\tubes_mll_wuwa\src\main.cpp
+	"mll_gacha.h"
+
+1797744702 source:c:\users\utank\onedrive\pictures\tugas kuliah\matkul semester 3\struktur data\tugasbesarstutafix\tubes_mll_wuwa\src\parent_anggotaa.cpp
+	"mll_gacha.h"
